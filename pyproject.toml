@@ -1,0 +1,38 @@
+[project]
+name = "dotaudit"
+version = "1.0.0"
+description = "Dotfiles Security & Quality Auditor — find secrets, misconfigurations in shell configs, SSH, credentials. Zero dependencies."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Kris Kimmerle"}]
+keywords = ["dotfiles", "security", "bashrc", "zshrc", "ssh", "audit", "secrets"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/dotaudit"
+Repository = "https://github.com/kriskimmerle/dotaudit"
+
+[project.scripts]
+dotaudit = "dotaudit:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["dotaudit"]
